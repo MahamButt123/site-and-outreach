@@ -9,8 +9,25 @@ const OTHER = ["--measure", "--leading", "--border-width", "--focus-width", "--f
 
 // YOUR TURN start decisions
 // Chapter 2.13. Write your four decisions. Each has a choice, a reason and what you rejected.
-const decisions: { title: string; choice: string; reason: string; rejected: string }[] = [];
-// YOUR TURN end decisions
+const decisions: { title: string; choice: string; reason: string; rejected: string }[] = [
+  {
+    title: "Typeface",
+    choice: "Inter",
+    reason: "I chose Inter because it is clean, modern and easy to read on my developer portfolio.",
+    rejected: "I rejected Literata because I wanted a modern sans-serif style."
+  },
+    {
+    title: "Spacing",
+    choice: "Seven spacing steps",
+    reason: "I chose seven steps to keep small gaps inside groups and larger gaps between sections.",
+    rejected: "I rejected using the same gap everywhere because it makes the layout less clear."
+  },
+  {
+  title: "Colour",
+  choice: "Palette C - Blue ink",
+  reason: "I chose this palette because all text colours meet the required 4.5:1 contrast ratio. The accent colour has a 6.13:1 contrast ratio.",
+  rejected: "I rejected brighter colours because I wanted a calm and readable design."
+}];
 
 export default function StylePage() {
   return (
