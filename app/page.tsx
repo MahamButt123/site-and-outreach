@@ -4,7 +4,7 @@ export default function Home() {
   return (
     <main>
       {/* YOUR TURN start home-hero */}
-      <h1 className="text-[#2563EB]">
+      <h1 style={{ color: "#2563EB" }}>
         I am a BS IT student who has built a Nike Shoe Landing Page using React
         and is learning full-stack development.
       </h1>
