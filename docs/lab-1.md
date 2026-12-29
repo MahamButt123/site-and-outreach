@@ -16,3 +16,8 @@
 - What I tried: two or three attempts, including failures, with the command or output
 - What worked and why
 - What I would do differently
+## Three questions (chapter 2.12)
+
+1. Information: My home heading tells visitors that I am a BS IT student learning full-stack development with MERN.
+2. Audience and purpose: It is for hiring managers and recruiters who want to know my background and career goal.
+3. Own content: The information comes from my real education, learning journey and career goal.
