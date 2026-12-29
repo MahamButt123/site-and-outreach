@@ -5,10 +5,16 @@ import "../styles/variables.css";
 import "../styles/site.css";
 import ViewBeacon from "../components/ViewBeacon";
 import { siteUrl } from "../lib/site-url";
+import { Inter } from "next/font/google";
 
 // YOUR TURN start font
-// Chapter 2.13. Import one family from next/font/google in two weights, here, and use it below.
-const font = { variable: "" };
+// One typeface, two weights.
+const font = Inter({
+  subsets: ["latin"],
+  weight: ["400", "700"],
+  variable: "--font-inter",
+  display: "swap",
+});
 // YOUR TURN end font
 
 // YOUR TURN start site-metadata
